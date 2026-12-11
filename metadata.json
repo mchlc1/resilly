@@ -1,0 +1,6 @@
+{
+  "name": "ResiliSense",
+  "description": "Platform intelijen risiko nilai tukar berbasis agen AI untuk membantu pelaku ekonomi digital memprediksi volatilitas, mengukur eksposur finansial, dan menjaga ketahanan bisnis dengan kendali human-in-the-loop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,60 @@
+{
+  "profile": {
+    "id": "demo-startup-01",
+    "businessName": "Nusantara Cloud Labs (Profil Demo)",
+    "businessType": "Startup Teknologi Digital",
+    "primaryCurrency": "USD",
+    "monthlyRevenueIdr": 150000000,
+    "foreignIncomeFx": 0,
+    "monthlyForeignExpenseFx": 3000,
+    "localOperationalExpenseIdr": 50000000,
+    "customExchangeRate": 16000,
+    "useMarketRate": true,
+    "revenueStreamsCount": 2,
+    "cashReserveMonths": 4,
+    "updatedAt": "2026-12-11T06:37:28.394Z"
+  },
+  "settings": {
+    "activeCurrency": "USD",
+    "forecastHorizon": 30,
+    "alertVolatilityThresholdPct": 10,
+    "alertMinResilienceScore": 60,
+    "preferredNotificationChannel": "Dasbor & Email Eksekutif (Simulasi)"
+  },
+  "approvals": [],
+  "reports": [],
+  "notifications": [
+    {
+      "id": "notif-seed-01",
+      "title": "Pemantauan Volatilitas USD/IDR Aktif",
+      "message": "Profil demo Startup Teknologi Digital aktif dengan eksposur biaya USD 3.000/bulan pada kurs simulasi Rp 16.000/USD.",
+      "severity": "info",
+      "channel": "Dasbor Internal",
+      "createdAt": "2026-12-11T06:37:28.394Z",
+      "read": false
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scen-seed-01",
+      "name": "Baseline Demo (+0% Perubahan Kurs)",
+      "createdAt": "2026-12-11T06:37:28.394Z",
+      "currency": "USD",
+      "rateChangePct": 0,
+      "scenarioRate": 16000,
+      "operatingProfitIdr": 52000000,
+      "profitDeltaIdr": 0,
+      "resilienceScore": 61
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log-seed-01",
+      "timestamp": "2026-12-11T06:37:28.394Z",
+      "actor": "Sistem",
+      "action": "Inisialisasi Profil Demo",
+      "detail": "Memuat profil Startup Teknologi Digital (Pendapatan Rp 150 Jt, Biaya USD 3.000, Opex Lokal Rp 50 Jt).",
+      "status": "Selesai"
+    }
+  ]
+}
